@@ -1,0 +1,27 @@
+[
+    {
+        "nombre": "patata",
+        "tiempo_regado": 22,
+        "tiempo_recoleccion": 200
+    },
+    {
+        "nombre": "tomate",
+        "tiempo_regado": 15,
+        "tiempo_recoleccion": 150
+    },
+    {
+        "nombre": "lechuga",
+        "tiempo_regado": 10,
+        "tiempo_recoleccion": 100
+    },
+    {
+        "nombre": "zanahoria",
+        "tiempo_regado": 18,
+        "tiempo_recoleccion": 180
+    },
+    {
+        "nombre": "cebolla",
+        "tiempo_regado": 20,
+        "tiempo_recoleccion": 220
+    }
+]
